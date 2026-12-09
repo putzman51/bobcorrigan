@@ -236,7 +236,7 @@
 
     <main id="main">
     <div class="hero">
-      <div class="rail" aria-hidden="true"><span></span><span class="r-v">316354</span><span class="r-t">PNW</span><span class="r-o">901</span></div>
+      <div class="rail" aria-hidden="true"><span></span><span class="r-v">316354</span><span class="r-t">PNW</span><span class="r-o">904</span></div>
       <div class="hero-main">
         <div class="who">
           <div>
@@ -248,9 +248,9 @@
 
         <div class="hero-grid">
           <div>
-            <div class="rating-row"><p class="rating-n" id="heroRating">901</p><img class="hero-pic pic-m" src="/images/hl/first-place-pier-park-sm.jpg" width="560" height="664" alt="Bob lying in a field of daisies after his first-place finish at Pier Park" decoding="async"></div>
-            <p class="rating-l">PDGA player rating <span>As of the November 10, 2026 update. For scale, 1000 is scratch golf.</span></p>
-            <p class="masters"><b>942</b><span>Masters rating <i>No. 1,494 worldwide, pro men 40–49</i></span></p>
+            <div class="rating-row"><p class="rating-n" id="heroRating">904</p><img class="hero-pic pic-m" src="/images/hl/first-place-pier-park-sm.jpg" width="560" height="664" alt="Bob lying in a field of daisies after his first-place finish at Pier Park" decoding="async"></div>
+            <p class="rating-l">PDGA player rating <span>As of the December 8, 2026 update. For scale, 1000 is scratch golf.</span></p>
+            <p class="masters"><b>945</b><span>Masters rating <i>No. 1,488 worldwide, pro men 40–49</i></span></p>
             <div class="hero-cta">
               <a class="btn violet" href="#rounds">See every round</a>
               <a class="btn ghost" href="https://www.pdga.com/player/316354" target="_blank" rel="noopener">Official PDGA profile</a>
@@ -261,12 +261,12 @@
               <b>Where my rounds land</b>
               <span class="key" aria-hidden="true"><span><i></i>One rated round</span><span><i class="k-hot"></i>950 or better</span><span><i class="k-out"></i>Dropped outlier</span></span>
             </figcaption>
-            <svg class="chart" id="spread" role="img" aria-label="Distribution of 49 round ratings from 821 to 966 (48 counted, 1 dropped), most of them between 870 and 930. The full list is in the All rounds table below."></svg>
+            <svg class="chart" id="spread" role="img" aria-label="Distribution of 50 round ratings from 821 to 966 (49 counted, 1 dropped), most of them between 870 and 930. The full list is in the All rounds table below."></svg>
           </figure>
         </div>
 
         <dl class="tally">
-          <div><dt>Rated rounds <span>plus 1 dropped</span></dt><dd id="tRounds">48</dd></div>
+          <div><dt>Rated rounds <span>including 1 dropped</span></dt><dd id="tRounds">50</dd></div>
           <div><dt>Best round <span id="tBestEv">Par for the Corpse 4</span></dt><dd id="tBest">966</dd></div>
           <div><dt>Rounds at 900+ <span id="tPct">42% of the time</span></dt><dd id="t900">20</dd></div>
           <div><dt>PDGA wins <span>in 2026</span></dt><dd>5</dd></div>
@@ -287,7 +287,7 @@
         <i aria-hidden="true">+</i>
         <span><b id="sPen">4</b> penalty strokes</span>
         <i class="eq" aria-hidden="true">=</i>
-        <span class="sum-t"><b id="sTotal">3,122</b> total strokes, all 49 rounds</span>
+        <span class="sum-t"><b id="sTotal">3,191</b> total strokes, all 50 rounds</span>
       </p>
 
       <div class="panel needs-js">
@@ -295,7 +295,7 @@
           <h3>The last 12 months</h3>
           <span class="key" aria-hidden="true"><span><i class="k-dot"></i>Round</span><span><i class="k-dot k-hot"></i>950 or better</span><span><i class="k-avg"></i>8-round average</span><span><i class="k-rt"></i>Player rating</span></span>
         </div>
-        <svg class="chart" id="line" role="img" aria-label="Round ratings over time with a rolling average of the last 8 rounds, set against the 901 player rating"></svg>
+        <svg class="chart" id="line" role="img" aria-label="Round ratings over time with a rolling average of the last 8 rounds, set against the 904 player rating"></svg>
       </div>
 
       <div class="trio needs-js">
@@ -315,7 +315,7 @@
 
       <noscript><p class="src">The charts and the round-by-round table need JavaScript. Every round is also listed on the PDGA ratings detail page linked below.</p></noscript>
       <details class="panel all needs-js">
-        <summary>All 49 rounds</summary>
+        <summary>All 50 rounds</summary>
         <div class="tscroll"><table class="rtab" id="all"></table></div>
       </details>
       <p class="src">Source: <a href="https://www.pdga.com/player/316354/details" target="_blank" rel="noopener">PDGA ratings detail</a>. Multi-day events and leagues are plotted on their start date. One round was dropped as an outlier. It knows what it did.</p>
@@ -413,7 +413,7 @@
 
   <script>
     (function () {
-      var PLAYER_RATING = 901;
+      var PLAYER_RATING = 904;
       // [event, tier, start date, division, score, round rating, counted?]
       var R = [
         ["Par for the Corpse 4","C","2026-10-31","MP40",49,966,1],
@@ -486,7 +486,7 @@
 
       // headline numbers come from the same data as the charts
       $('heroRating').textContent = PLAYER_RATING;
-      $('tRounds').textContent = counted.length;
+      $('tRounds').textContent = R.length;
       $('tBest').textContent = best.rt;
       $('tBestEv').textContent = best.ev;
       $('t900').textContent = n900;
